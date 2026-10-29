@@ -201,6 +201,22 @@ The controller always sends `STOP` unless `--execute` is explicitly provided.
 | [`scripts/`](scripts/) | Reproducible figure-generation utilities |
 | [`github-research-papers/`](github-research-papers/) | Related research implementations used for method study |
 
+
+
+## Mobile Robot Navigation Research Repositories
+
+| No. | Project | GitHub Repository | Notebook / Example Code |
+|---|---|---|---|
+| 1 | HOV-SG | [GitHub](https://github.com/hovsg/HOV-SG) | [Applications](https://github.com/hovsg/HOV-SG/tree/main/application) |
+| 2 | NaVILA | [GitHub](https://github.com/AnjieCheng/NaVILA) | [Evaluation Scripts](https://github.com/AnjieCheng/NaVILA/tree/main/evaluation) |
+| 3 | NaVid-VLN-CE | [GitHub](https://github.com/jzhzhang/NaVid-VLN-CE) | [Navigation Agent](https://github.com/jzhzhang/NaVid-VLN-CE/blob/main/agent_navid.py) |
+| 4 | LM-Nav | [GitHub](https://github.com/blazejosinski/lm_nav) | [Colab](https://github.com/blazejosinski/lm_nav/blob/main/colab_experiment.ipynb) / [Jupyter](https://github.com/blazejosinski/lm_nav/blob/main/jupyter_experiment.ipynb) |
+| 5 | VisualNav Transformer (ViNT) | [GitHub](https://github.com/robodhruv/visualnav-transformer) | [Training & Deployment](https://github.com/robodhruv/visualnav-transformer) |
+| 6 | VLM-Nav | [GitHub](https://github.com/gcsarker/vlm_nav) | [AirSim Code](https://github.com/gcsarker/vlm_nav) |
+| 7 | VLMaps | [GitHub](https://github.com/vlmaps/vlmaps) | [Google Colab](https://colab.research.google.com/drive/1xsH9Gr_O36sBZaoPNq1SmqgOOF12spV0?usp=sharing) / [Demo](https://github.com/vlmaps/vlmaps/tree/demo) |
+
+
+
 ## Supporting Documentation
 
 - [FYP1 15-Minute Presentation Script](docs/fyp1_15_minute_presentation_script.md)
