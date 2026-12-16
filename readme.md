@@ -216,15 +216,6 @@ The controller always sends `STOP` unless `--execute` is explicitly provided.
 | 7 | VLMaps | [GitHub](https://github.com/vlmaps/vlmaps) | [Google Colab](https://colab.research.google.com/drive/1xsH9Gr_O36sBZaoPNq1SmqgOOF12spV0?usp=sharing) / [Demo](https://github.com/vlmaps/vlmaps/tree/demo) |
 
 
-
-## Supporting Documentation
-
-- [FYP1 15-Minute Presentation Script](docs/fyp1_15_minute_presentation_script.md)
-- [Research-Paper Method Selection](docs/research_paper_method_selection.md)
-- [Docker Laptop Demonstration Setup](docs/laptop_only_expected_results_setup.md)
-- [Raspberry Pi 4 Full Software Setup](docs/raspberry_pi_4_full_software_setup.md)
-- [Circuit Wiring Guide](docs/circuit_wiring_guide.md)
-
 ## Limitations
 
 - The Docker detector is tuned to grey-blue doors in one corridor and is not a
